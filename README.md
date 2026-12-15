@@ -3,8 +3,8 @@
 ![Rental Reconcile](docs/banner.svg)
 
 A damage, charge and fleet-use reconciliation register for
-independent car-rental operators (pool idea 490 in the OVIA
-income-ideas programme). An operator's margin leaks in the gap
+independent car-rental operators. An operator's margin leaks
+in the gap
 between the car that went out, the car that came back and the
 charges that were actually collected: damage argued from memory,
 toll and ticket charges arriving weeks after the renter has gone,

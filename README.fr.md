@@ -4,8 +4,7 @@
 
 Un registre de rapprochement des dommages, des frais et de
 l'utilisation du parc pour les exploitants indépendants de
-location de voitures (idée nº 490 du bassin d'idées du
-programme d'idées de revenus OVIA). La marge d'un exploitant
+location de voitures. La marge d'un exploitant
 fuit dans l'écart entre la voiture qui est partie, la voiture
 qui est revenue et les frais qui ont réellement été perçus :
 des dommages discutés de mémoire, des frais de péage et de

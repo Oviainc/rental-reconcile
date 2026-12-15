@@ -16,7 +16,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-from .analyze import (ChargeMatch, Close, CurrencyFlag, DamageFile,
+from .analyze import (ChargeMatch, Close, CurrencyFlag,
                       OperatorReport)
 from .model import Charge, Rental
 

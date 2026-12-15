@@ -70,9 +70,8 @@ same mark. Marks are never merged beyond that: "scratch: rear
 bumper" and "scratch: rear door" stay different marks, because
 merging them would invent condition the records do not prove.
 
-No-invention rule, same discipline as the seat sentinel and the
-AP sentinel: a field the input leaves blank stays None or empty
-on the record. Analysis never fills a gap with an assumed value:
+No-invention rule: a field the input leaves blank stays None or
+empty on the record. Analysis never fills a gap with an assumed value:
 a missing odometer reading means the kilometre line is not
 computed, never that the car drove zero kilometres.
 """

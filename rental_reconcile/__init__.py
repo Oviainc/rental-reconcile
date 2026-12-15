@@ -1,4 +1,4 @@
-"""Rental Reconcile: Location Relue (pool idea 490).
+"""Rental Reconcile: Location Relue.
 
 Reads one rental operator's rentals, post-return charges, rate
 card and per-car document expiries from CSV files, and reconciles

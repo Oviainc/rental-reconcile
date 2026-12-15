@@ -3,9 +3,8 @@
 ![Rental Reconcile](docs/banner.svg)
 
 Un registro de conciliación de daños, cargos y uso de flota
-para operadores independientes de alquiler de coches (idea
-n.º 490 de la reserva de ideas del programa de ideas de
-ingresos de OVIA). El margen de un operador se escapa por la
+para operadores independientes de alquiler de coches. El
+margen de un operador se escapa por la
 brecha entre el coche que salió, el coche que volvió y los
 cargos que realmente se cobraron: daños discutidos de
 memoria, cargos de peaje y multas que llegan semanas después
