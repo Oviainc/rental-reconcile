@@ -1,0 +1,7 @@
+operator,rental_id,car_id,location_out,location_in,renter_ref,start_date,end_date,status,km_included,odo_out,odo_in,fuel_out,fuel_in,damage_out,damage_in
+Location Boreale,R-001,B-101,Montreal Airport,Montreal Airport,REN-501,2026-12-01,2026-12-03,closed,600,10000,10520,50,50,,
+Location Boreale,R-002,B-101,Montreal Airport,Montreal Airport,REN-502,2026-12-05,2026-12-06,closed,400,10520,11020,50,32,,scratch: rear bumper
+Location Boreale,R-003,B-102,Quebec City,Quebec City,REN-503,2026-12-02,2026-12-09,closed,1600,20000,21500,60,60,,
+Location Boreale,R-004,B-103,Montreal Airport,Montreal Airport,REN-504,2026-12-10,2026-12-12,closed,300,30000,30250,40,40,chip: windshield,chip: windshield
+Location Boreale,R-005,B-103,Montreal Airport,Quebec City,REN-505,2026-11-28,2026-11-30,closed,500,29500,30000,40,40,,
+Location Boreale,R-006,B-104,Quebec City,,REN-506,2026-12-12,,open,,45000,,55,,,

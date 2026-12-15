@@ -1,0 +1,5 @@
+operator,car_id,item,expiry_date
+Location Boreale,B-101,inspection,2027-06-30
+Location Boreale,B-102,registration,2026-12-01
+Location Boreale,B-103,tyres,2027-01-05
+Location Boreale,B-104,inspection,2027-03-15

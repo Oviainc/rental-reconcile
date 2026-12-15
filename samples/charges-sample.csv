@@ -1,0 +1,6 @@
+operator,charge_id,car_id,charge_type,amount,incurred_date,received_date
+Location Boreale,CH-1,B-101,toll,12.50,2026-12-05,2026-12-20
+Location Boreale,CH-2,B-101,ticket,85.00,2026-12-02,2026-12-18
+Location Boreale,CH-3,B-102,parking,24.00,2026-12-15,2026-12-19
+Location Boreale,CH-4,B-999,toll,9.75,2026-12-05,2026-12-11
+Location Boreale,CH-5,B-103,toll,6.25,2026-11-29,2026-12-08

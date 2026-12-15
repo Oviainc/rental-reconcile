@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#16283d"/>
+  <path d="M 1131 118 A 82 82 0 1 1 1068 68" fill="none" stroke="#8fc3ee" stroke-width="15" stroke-linecap="round"/>
+  <path d="M 1041 38 L 1072 71 L 1012 84 Z" fill="#8fc3ee"/>
+  <circle cx="1050" cy="150" r="17" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.35"/>
+  <rect x="1038" y="160" width="24" height="34" rx="6" fill="#ffffff" opacity="0.35"/>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#ffffff" letter-spacing="5">RENTAL RECONCILE</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#8fc3ee">Location Relue — every rental closed against itself</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>
